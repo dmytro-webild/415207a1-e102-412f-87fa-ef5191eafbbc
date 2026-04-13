@@ -55,10 +55,10 @@ export default function LandingPage() {
       testimonials={[
         {
           name: "Mark D.",          handle: "@markd",          testimonial: "Best haircut I have ever had. The attention to detail is unmatched.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-man-getting-his-hair-washed_23-2149220571.jpg",          imageAlt: "barber shop interior modern dark"},
+          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-man-getting-his-hair-washed_23-2149220571.jpg?_wi=1",          imageAlt: "barber shop interior modern dark"},
         {
           name: "James R.",          handle: "@j_r",          testimonial: "Elite Barber is the go-to spot. Professional, clean, and top-tier service.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/side-view-woman-getting-ready-giving-haircut-her-client_23-2148353413.jpg",          imageAlt: "barber shop interior modern dark"},
+          imageSrc: "http://img.b2bpic.net/free-photo/side-view-woman-getting-ready-giving-haircut-her-client_23-2148353413.jpg?_wi=1",          imageAlt: "barber shop interior modern dark"},
         {
           name: "Kevin L.",          handle: "@kev",          testimonial: "Always leave looking sharp. Highly recommend.",          rating: 5,
           imageSrc: "http://img.b2bpic.net/free-photo/handsome-bearded-man-barbershop-barber-work_627829-7351.jpg",          imageAlt: "barber shop interior modern dark"},
@@ -75,7 +75,7 @@ export default function LandingPage() {
         {
           text: "View Services",          href: "#services"},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/medium-shot-man-getting-his-hair-washed_23-2149220571.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/medium-shot-man-getting-his-hair-washed_23-2149220571.jpg?_wi=2"
       mediaAnimation="slide-up"
       avatars={[
         {
@@ -180,7 +180,7 @@ export default function LandingPage() {
       description="Ready for a transformation? Give us a call or book your next session using our online portal below. We look forward to seeing you."
       mediaAnimation="slide-up"
       mediaPosition="right"
-      imageSrc="http://img.b2bpic.net/free-photo/side-view-woman-getting-ready-giving-haircut-her-client_23-2148353413.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/side-view-woman-getting-ready-giving-haircut-her-client_23-2148353413.jpg?_wi=2"
     />
   </div>
 
